@@ -1,0 +1,2 @@
+# Prism-Insurance-data-visualisation-and-analytics-project-on-power-bi
+This project is about the performance of a private limited  in the insurance sector , the data represents how different policies  have performed in the market , how much premium  has the companies received through different policies and how much premium has been delivered in the market. It also has many other key representations.
